@@ -1,0 +1,21 @@
+ID tetap: Female. Di profil outfit gunakan "master_body": "Female". Revisi dilacak melalui Git, bukan nama file.
+
+MASTER RIG FEMALE  /  07 wira_kun3 × 09 Rip_akuba2  /  Blender 5.2.6
+
+PILIH FILE
+Female.blend — badan Female tanpa kepala, Pose Mode, siap dipose. Buka Dope Sheet → Action Editor, pilih armature MASTER • 07x09 lalu pilih 01 | Walk atau 02 | Wave untuk mengaktifkan animasi. Jangan pilih varian Blink untuk armature. Untuk kembali netral lepaskan action dengan X lalu A, Alt+G, Alt+R, Alt+S di Pose Mode.
+Walk.blend — contoh dengan kepala Rereee, rambut dan kedipan. Tekan Space untuk jalan. Untuk melambai ubah action armature ke 02 | Wave. 96 frame @ 24 fps per action. Kunci 97 menutup siklus. Kamera Portrait, Front dan Side mengikuti Travel. Animasi maju, bukan jalan di tempat.
+Dialog.blend (hanya di ZIP pribadi) — contoh terpisah dengan kepala Rereee dan audio Dialog.mp3 yang sudah dikemas. Frame 267 memulai kalimat pertama Dara. Lip-sync 6 bagian Dara menggunakan estimasi viseme A/O/E/M dari waktu kata dan amplitudo, bukan analisis fonem presisi. Mulut karakter lain tidak dianimasikan. Ini bukan film penuh.
+Female.glb — salinan portabel mesh + skin, 22 joint ekspor, tanpa animasi, driver, dan widget Blender. Gunakan .blend untuk penyuntingan rig lengkap.
+Preview.mp4 — 4 detik jalan dan 3 detik melambai, pratinjau 12 fps tanpa suara.
+
+KONTROL
+Pilih armature, Ctrl+Tab → Pose Mode. Gunakan G untuk geser, R untuk putar dan I untuk keyframe. L/R berdasarkan sisi karakter. ROOT memindahkan semuanya. Travel memindahkan badan, target siku dan lutut; target kaki tetap tertambat ke ROOT. Pelvis mengatur tinggi dan arah pinggul. Spine, Chest, Neck, Head mengatur tubuh atas. Ponytail dan Fringe menggerakkan rambut contoh.
+Foot_IK.L/R untuk posisi dan rotasi kaki. Knee.L/R mengarahkan tekukan. Constraint Sole guard membatasi pusat pergelangan pada garis tengah dan lantai; bukan collision solver seluruh tubuh. Usahakan telapak datar saat menumpu. Jangan menjauhkan target melebihi jangkauan kaki. Untuk langkah baru, pertahankan posisi target kaki di sepanjang fase tumpuan.
+UpperArm, Forearm dan Hand adalah FK. Untuk IK, posisikan Hand_IK di pergelangan sebelum mengganti properti IK di N → Item → Custom Properties dari 0 ke 1. Geser Elbow untuk arah siku. Rotasi Hand untuk arah telapak. Socket.L/R di koleksi tulang Helpers bisa menjadi parent properti. Tangan asli 07 tidak memakai ruas jari buatan.
+
+PASANG KEPALA
+Mulai dari Female.blend dalam pose netral. HEAD_SOCKET adalah Empty yang mengikuti tulang Head. Titik acuan dalam koordinat badan: (0, -0.03, 5.09), depan -Y, atas +Z. Aktifkan Overlays → Extras bila perlu. Buat satu Empty sebagai induk kepala dan rambut, atur ukuran dan posisinya bersama sampai pas di leher. Pilih induk itu, lalu pilih HEAD_SOCKET sebagai objek aktif, Ctrl+P → Object (Keep Transform). Putar Head di Pose Mode dan periksa sambungan. Jangan beri bone parent tambahan pada mesh yang sudah mengikuti Head lewat modifier Armature. Di file demo, koleksi HEAD • Rereee dapat disembunyikan lewat Outliner (ikon mata dan kamera). Kepala lain tetap membutuhkan kalibrasi, termasuk ekspresi dan rambutnya.
+
+BATAS PENGUJIAN
+Badan dasar Female: 24.469 vertex, 48.934 segitiga, 34 tulang termasuk kontrol. Semua vertex sudah diberi bobot. Uji BVH pada mesh badan setiap frame 1–96 masing-masing action Walk dan Wave tidak mendeteksi perpotongan segitiga non-tetangga. Pengujian tidak mencakup rambut, pakaian, atau pose baru. Badan masih menggunakan material clay; belum memiliki UV baru, outfit, atau simulasi kain. 
