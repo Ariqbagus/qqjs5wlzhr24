@@ -4,7 +4,7 @@ Untuk Blender 5.2.6. `master_body` tetap `Female`; gunakan commit Git untuk revi
 
 ## Coba dulu
 
-Di ZIP buka `Examples/Midnight-Walk.blend` atau `Examples/Cherry-Wave.blend`. Tekan Space. Untuk melihat garis dan warna asli pilih Material Preview atau F12. Warna solid viewport hanya mewakili warna dasar. File master tanpa kepala adalah `Female.blend`. Untuk mulai dengan contoh kepala gunakan `Walk.blend`.
+Di ZIP buka `Examples/Damia-Midnight-Walk.blend` atau `Examples/Damia-Cherry-Wave.blend`. Tekan Space. Untuk melihat garis dan warna asli pilih Material Preview atau F12. Warna solid viewport hanya mewakili warna dasar. File master tanpa kepala adalah `Female.blend`. Untuk mulai dengan contoh kepala gunakan `Walk.blend`.
 
 1. Simpan salinan. Buka workspace **Scripting**. Di Text Editor pilih **Wardrobe.py** dari daftar teks internal dan jalankan **Run Script** (Alt+P saat kursor di editor). Tidak perlu mengaktifkan Auto Run Python global. Setelah membuka file lain, jalankan ulang jika panel belum tampil.
 2. Kembali ke Layout. Di 3D View tekan **N → Outfit**. Klik nama set untuk mengganti seluruh outfit. Tindakan ini mengganti bake aktif dan mengembalikan timeline ke frame pertama.
@@ -12,6 +12,14 @@ Di ZIP buka `Examples/Midnight-Walk.blend` atau `Examples/Cherry-Wave.blend`. Te
 4. **Live** berarti solver Cloth aktif. Proxy berupa kawat digunakan untuk tabrakan dan tidak ikut render. **Periksa + Bake** menyimulasikan satu rentang frame berurutan dan memeriksa semua frame sebelum menyimpan hasilnya sebagai shape key. Blender bisa berhenti merespons sementara. Simpan .blend setelah selesai. Gerakan tidak memerlukan cache eksternal.
 5. **Setelah mengubah pose, action, timing, proporsi, atau keyframe**, gunakan **Reset ke Live** lalu **Periksa + Bake** lagi. Bake lama mengikuti gerak lama, bukan otomatis menyesuaikan. Reset memakai salinan parameter saat outfit dipasang, bukan teks JSON yang baru diedit. Untuk menerapkan edit profil, klik nama set lagi. Maksimum 300 frame per bake. Untuk dialog panjang, pilih potongan timeline pendek dahulu.
 6. Bila gagal, lihat `CollisionGuard.json` di Text Editor: setiap baris gagal berisi [frame, jumlah pasangan segitiga rok–badan, pasangan rok non-bertetangga]. Koreksi clearance, pola atau animasi lalu jalankan ulang. `Periksa semua frame` menguji hasil, tidak memperbaiki otomatis.
+
+## Lapisan 3D: Damia
+
+`Female.blend`, `Walk.blend`, dan keempat contoh Damia menyimpan template 3D `Library | Damia` beserta tekstur yang dikemas. Template bukan objek yang muncul di render. Pilih set dasar dahulu lalu klik **Pasang Damia**. Tanpa set, tombol memasang Midnight juga. **Lepas Damia** hanya melepas lapisan luar. Mengganti set penuh menghapus baju luar; tombol padu padan dan Reset ke Live mempertahankannya. Tombol **Uji kontak Damia** menguji semua frame dan menyimpan `DamiaGuard.json` di Text Editor. Urutan data kegagalan: `[frame, atasan–badan, atasan–rok, atasan–diri sendiri]`. Bake juga memeriksa lapisan Damia jika aktif. Rok yang disembunyikan tetap ikut pemeriksaan. Jika simulasi baru gagal, coba ubah profil dan pasang ulang atau koreksi pose. Periksa lagi setelah mengganti action.
+
+Sumber: `Roblox Animation/avatar/cewek/Damia_bluewhite.glb`, primitive `Handle2Mtl`. `Damia.py` menyesuaikan potongan bahu, lengan dan badan dengan profil khusus Female. Tekstur asli dipertahankan dengan koreksi kecerahan. Tali terpisah yang memotong bahu dibuang; penutup yang masuk ke badan dipangkas di rest pose. Bentuk akhir bukan salinan satu banding satu. Lapisan dasar tetap tampak di bukaan. Atasan mengikuti rig dengan skinning (bukan simulasi lengan). Hanya rok memakai solver Cloth. Pengujian lapisan ini tidak mencakup rambut, kepala atau ketebalan kain. Tidak ada klaim bahwa mesh GLB lain dapat dipasang tanpa kalibrasi.
+
+Untuk membangun ulang dari checkout repo, buat empat bake dasar memakai `test.py` seperti di bawah, lalu `VERIFY=1 EMBED=1 blender -b --factory-startup --python-exit-code 1 -P Wardrobe/outer_test.py`. Folder sumber bake bawaan `/tmp/wardresult`; keluaran `/tmp/DamiaTests`. `EMBED=1` memperbarui file master di checkout. Berkas ZIP dapat langsung dipakai tanpa build. Hasil tes dilacak di `Reports/Damia-*.json`.
 
 ## Membuat profil sendiri
 

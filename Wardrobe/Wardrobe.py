@@ -31,6 +31,7 @@ def read_profile(text):
 def profile(name):return read_profile(b.data.texts['Item.'+name+'.json'].as_string())
 def item(tag):return next((o for o in b.context.scene.objects if o.get('_outfit')==tag),None)
 def clean():
+    if item('outer'):outer_toggle()
     for ob in list(b.context.scene.objects):
         if ob.get('_outfit') not in ('shell','proxy','skirt'):continue
         me=ob.data;b.data.objects.remove(ob,do_unlink=True)
@@ -144,6 +145,7 @@ def validate(V,B,start):
 def bake():
     sc=b.context.scene;o=item('skirt');a,_=rig();start=sc.frame_start;V,B=capture();report=validate(V,B,start)
     if report['failures_frame_body_self']:raise ValueError('Kontak gagal. Lihat CollisionGuard.json. Bake dibatalkan.')
+    if item('outer') and check_outer()['failures_frame_body_skirt_self']:raise ValueError('Kontak Damia gagal; lihat DamiaGuard.json')
     # Store solved local positions, not double-deformed vertices. Live modifiers can be regenerated from embedded profile.
     for mod in list(o.modifiers):o.modifiers.remove(mod)
     o.data.vertices.foreach_set('co',V[0].ravel());o.shape_key_add(name='Basis');keys=o.data.shape_keys
@@ -196,6 +198,35 @@ def swap(slot,name):
     if slot=='Leg':p['leg_trim']=other.get('leg_trim',other['trim'])
     model=item('shell');ids=np.empty(len(model.data.polygons),dtype='i');model.data.polygons.foreach_get('material_index',ids);style(model,p);model.data.polygons.foreach_set('material_index',ids);model.data.update();slots=json.loads(sc['outfit_slots']);slots[slot]=name;cfg['slots']=slots;sc['outfit_profile']=json.dumps(cfg);sc['outfit_slots']=json.dumps(slots)
 
+
+def outer_toggle():
+    top=item('outer');s=b.context.scene
+    if top:
+        mesh=top.data;b.data.objects.remove(top,do_unlink=True)
+        if not mesh.users:b.data.meshes.remove(mesh)
+        if 'outer_report' in s:del s['outer_report']
+        return
+    a,_=rig();template=b.data.objects.get('Library | Damia')
+    if template is None:raise ValueError('Template Damia tidak ditemukan')
+    if item('skirt') is None:install(profile('Midnight'))
+    top=template.copy();top.use_fake_user=False;top.data=template.data.copy();link(top,'outer');top.parent=a;top.modifiers[0].object=a;top.name='Damia | Balloon';b.context.view_layer.update()
+
+def check_outer():
+    s=b.context.scene;f0=s.frame_current;top=item('outer');shell=item('shell');sk=item('skirt')
+    if top is None or shell is None or sk is None:raise ValueError('Pasang set dan Damia dahulu')
+    if s.frame_end-s.frame_start>=300:raise ValueError('Maksimal 300 frame')
+    t,u,k=[triangles(ob) for ob in [top,shell,sk]];fail=[]
+    try:
+        for f in range(s.frame_start,s.frame_end+1):
+            s.frame_set(f);b.context.view_layer.update()
+            A,B,C=[BVHTree.FromPolygons(points(ob).tolist(),faces,all_triangles=True) for ob,faces in [(top,t),(shell,u),(sk,k)]]
+            body=len(A.overlap(B));skirt_count=len(A.overlap(C));folds=sum(1 for i,j in A.overlap(A) if i<j and not set(t[i]).intersection(t[j]))
+            if body or folds or skirt_count:fail.append([f,body,skirt_count,folds])
+    finally:s.frame_set(f0)
+    count=s.frame_end-s.frame_start+1;s['outer_report']=f'Damia: {count} frame | {len(fail)} gagal'
+    report={'outer':'Damia','profile':s.get('outfit_name'),'action':s.get('outfit_action'),'frames':count,'failures_frame_body_skirt_self':fail}
+    txt=b.data.texts.get('DamiaGuard.json') or b.data.texts.new('DamiaGuard.json');txt.clear();txt.write(json.dumps(report,indent=2));return report
+
 def mode_object():
     if b.context.mode!='OBJECT':b.ops.object.mode_set(mode='OBJECT')
 class WARDROBE_OT_run(b.types.Operator):
@@ -209,12 +240,17 @@ class WARDROBE_OT_run(b.types.Operator):
                 _,slot,name=cmd.split(':');swap(slot,name)
             elif cmd=='skirt':
                 o=item('skirt');o.hide_render=not o.hide_render;o.hide_set(o.hide_render)
+            elif cmd=='outer':outer_toggle()
+            elif cmd=='outer_check':
+                if check_outer()['failures_frame_body_skirt_self']:raise ValueError('Lihat DamiaGuard.json')
             elif cmd=='remove':clean()
             elif cmd=='bake':bake()
             elif cmd=='check':
                 if check_range()['failures_frame_body_self']:raise ValueError('Periksa CollisionGuard.json')
             elif cmd=='skin':transfer(context.active_object)
-            elif cmd=='live':install(read_profile(sc['outfit_profile']))
+            elif cmd=='live':
+                had_top=bool(item('outer'));install(read_profile(sc['outfit_profile']))
+                if had_top:outer_toggle()
             elif cmd.startswith('set:'):install(profile(cmd[4:]))
             else:raise ValueError('Perintah tidak dikenal')
             self.report({'INFO'},sc.get('outfit_report',cmd+' OK'));return {'FINISHED'}
@@ -236,6 +272,12 @@ class WARDROBE_PT_panel(b.types.Panel):
             if txt.name.startswith('Item.') and txt.name.endswith('.json'):
                 name=txt.name[5:-5];l.operator('wardrobe.run',text=name,icon='MATERIAL').op='set:'+name
         l.operator('wardrobe.load',icon='FILE_FOLDER');l.separator()
+        if b.data.objects.get('Library | Damia'):
+            outer=l.box();outer.label(text='Lapisan 3D • Damia')
+            outer.operator('wardrobe.run',text='Lepas Damia' if item('outer') else 'Pasang Damia').op='outer'
+            if item('outer'):
+                outer.operator('wardrobe.run',text='Uji kontak Damia').op='outer_check'
+                if sc.get('outer_report'):outer.label(text=sc['outer_report'])
         if item('skirt'):
             slots=json.loads(sc['outfit_slots']);mix=l.box();mix.label(text='Padu padan • tanpa bake ulang')
             for slot,label in [('Top','Atasan'),('Leg','Legging'),('Shoe','Sepatu')]:
