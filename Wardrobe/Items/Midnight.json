@@ -1,0 +1,6 @@
+{
+  "master_body": "Female", "name": "Midnight", "layer": 2,
+  "surface": {"skin":"eab19a", "top":"254357", "panel":"156b79", "trim":"9ff1dd", "leggings":"202438", "shoes":"e0f1ed", "sole":"27334a", "sleeve": 3.10},
+  "skirt": {"color":"1b334c", "accent":"4db8af", "hem":"c8fff2", "length":1.63, "flare":0.21, "pleats":12, "clearance":0.085},
+  "physics": {"mass":0.16, "bending":0.65, "damping":3.0, "collision_distance":0.024, "self_collision":true, "quality":6}
+}

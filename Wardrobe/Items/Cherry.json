@@ -1,0 +1,6 @@
+{
+  "master_body": "Female", "name": "Cherry", "layer": 2,
+  "surface": {"skin":"eab19a", "top":"882a46", "panel":"ba4056", "trim":"ffe6b5", "leggings":"342438", "shoes":"482d43", "sole":"f3cf94", "sleeve": 4.07},
+  "skirt": {"color":"9a2947", "accent":"471e36", "hem":"ffdf9f", "length":1.79, "flare":0.245, "pleats":10, "clearance":0.09},
+  "physics": {"mass":0.2, "bending":0.95, "damping":3.4, "collision_distance":0.025, "self_collision":true, "quality":6}
+}

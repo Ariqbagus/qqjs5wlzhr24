@@ -1,0 +1,7 @@
+{
+  "profile": "Midnight",
+  "start": 1,
+  "frames": 96,
+  "test": "skirt-body and nonadjacent skirt triangle intersections",
+  "failures_frame_body_self": []
+}
