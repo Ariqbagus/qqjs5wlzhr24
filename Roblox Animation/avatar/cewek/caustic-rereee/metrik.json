@@ -1,0 +1,29 @@
+{
+ "drop": 0.1,
+ "mode": "static",
+ "kepala-rereee_z_sebelum": [
+  5.17,
+  6.309
+ ],
+ "rambut-rereee_z_sebelum": [
+  4.948,
+  6.87
+ ],
+ "kepala-rereee_z_sesudah": [
+  5.07,
+  6.209
+ ],
+ "rambut-rereee_z_sesudah": [
+  4.848,
+  6.77
+ ],
+ "badan_z_sesudah": [
+  0.0,
+  5.168
+ ],
+ "leher-silinder_z_sesudah": [
+  4.84,
+  5.26
+ ],
+ "leher_terbuka_perkiraan": 0.22
+}

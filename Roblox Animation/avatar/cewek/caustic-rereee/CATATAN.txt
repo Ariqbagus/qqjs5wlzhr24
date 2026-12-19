@@ -1,0 +1,19 @@
+Leher diturunkan, 19 Des 2026
+Vonis Ariq: besarnya sudah pas, tapi ketinggian.
+
+Kepala + rambut diturunkan 0,10 dari kenaikan 0,20 kemarin, jadi
+net naik 0,10. Dagu z 5,170 -> 5,070, leher terbuka perkiraan
+0,32 -> 0,22 dari bahu. Lebar silinder tetap 0,36 x 0,28, tidak
+diubah. Badan dan baju tidak disentuh.
+
+Blend jalan: head, hair, Viseme Lip/Tongue location.z 0,20 -> 0,10.
+Tumpang tindih leher ke kepala 0,295-0,300 di frame 1/60/120/240,
+tidak ada celah pas bergerak. Video belum di-render ulang.
+
+Render Cycles CPU 48 sampel front/leher-depan/leher-samping.
+Berkas: caustic-rereee-leher-turun.blend,
+caustic-rereee-jalan-leher-turun.blend, turun_leher.py,
+metrik.json, metrik-jalan.json.
+
+Disetujui Ariq: perfect, commit, 19 Des 2026 21.41 WIB.
+Video 10 detik belum di-render ulang dengan leher final ini.

@@ -1,0 +1,58 @@
+{
+ "drop": 0.1,
+ "mode": "jalan",
+ "head-rereee_loc_z_sebelum": 0.2,
+ "head-rereee_loc_z_sesudah": 0.1,
+ "hair-rereee_loc_z_sebelum": 0.2,
+ "hair-rereee_loc_z_sesudah": 0.1,
+ "Viseme \u2022 Lip_loc_z_sebelum": 0.2,
+ "Viseme \u2022 Lip_loc_z_sesudah": 0.1,
+ "Viseme \u2022 Tongue_loc_z_sebelum": 0.2,
+ "Viseme \u2022 Tongue_loc_z_sesudah": 0.1,
+ "frame": {
+  "1": {
+   "leher-silinder": [
+    4.744,
+    5.306
+   ],
+   "head-rereee": [
+    5.009,
+    6.196
+   ],
+   "tumpang_tindih_z": 0.297
+  },
+  "60": {
+   "leher-silinder": [
+    4.745,
+    5.307
+   ],
+   "head-rereee": [
+    5.012,
+    6.197
+   ],
+   "tumpang_tindih_z": 0.295
+  },
+  "120": {
+   "leher-silinder": [
+    4.744,
+    5.308
+   ],
+   "head-rereee": [
+    5.008,
+    6.2
+   ],
+   "tumpang_tindih_z": 0.3
+  },
+  "240": {
+   "leher-silinder": [
+    4.744,
+    5.308
+   ],
+   "head-rereee": [
+    5.008,
+    6.2
+   ],
+   "tumpang_tindih_z": 0.3
+  }
+ }
+}
