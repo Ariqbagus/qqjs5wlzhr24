@@ -1,0 +1,81 @@
+Dual Winged Samurai, Look Roblox 5038845375075713264, outfit 5735480506956337.
+Diambil 21 Des 2026 dini hari WIB atas perintah Ariq. Tidak di-commit.
+
+SUMBER: MODEL OUTFIT UTUH, BUKAN ITEM TERPISAH
+- JSON model render outfit Roblox:
+  https://t3.rbxcdn.com/30DAY-Avatar-A0B1AD658DA72A3BC2ED2DDD5CB31A9D-Obj
+- obj 30DAY-d862c25e8401bd60c51e600b1733bd80 (4.637.500 byte, dari t7.rbxcdn.com),
+  mtl 30DAY-2ba7949fc3ebc0901f4393512c85f1a9 (dari t1), 11 tekstur.
+  Tiap berkas CDN hanya terbuka di satu host t0 sampai t7, jadi hostnya dicari
+  satu per satu. Sembilan tekstur basecolor berhasil; dua yang gagal di semua
+  host adalah map_Ns 30DAY-ae32dabd113e4775411fd37758d32b27 dan
+  map_Ke 30DAY-881b2a22d05cc3e81ee423060b2f96b6, keduanya cuma peta
+  specular dan emissive Handle2, bukan warna dasar, jadi tampilan tidak bolong.
+- Berkas mentah di model-utuh/: model.json, model.obj, model.mtl, tekstur PNG,
+  build_glb.py. Y digeser turun 100 (offset render Roblox), posisi bagian lain
+  tidak digeser sama sekali. Tekstur overlay Player2 dikomposit di atas warna
+  kulit F3DFD1 supaya tidak bolong transparan.
+- Hasil badan polos sebelumnya (rakitan item terpisah, lima item terkunci 401)
+  sudah digantikan hasil ini. Skrip lama assemble.py dan raw/ tinggal arsip.
+
+HASIL
+- dual-winged-samurai.glb (2.819.744 byte): 16 node, 6 material, 5 tekstur,
+  14.818 segitiga, tinggi 6,672 stud, lebar 4,371 stud.
+  Isinya rambut Phainon (Handle1), kimono Handle2 tanpa komponen kepala Gojo,
+  tailcoat (Handle6), shoulder cloak biru emas (Handle7), kepala Faceless dan
+  bagian badan Player1 sampai Player12. Lengan bawah dan tangan Player9,
+  Player10, Player11, Player12 dikembalikan 21 Des 2026 sesudah sempat
+  dihapus dan terlihat buntung. Atas perintah Ariq 21 Des 2026 wajah, leher,
+  lengan bawah, tangan, dan kaki dibuat satu warna kulit cokelat hangat seperti
+  pita kulit di kaki: kepala Player1, leher Player2, dan Player9 sampai
+  Player12 memakai material kulit polos yang sama, faktornya dikompensasi ke
+  B86639 karena renderer C++ memperlakukan warna material polos dan tekstur
+  kaki berbeda. Terukur median piksel permukaan depan di render: wajah 977459,
+  tangan kiri dan kanan 987459, kaki 967359, selisih 1 sampai 2 per kanal,
+  terbaca satu warna. Rambut, kimono, torso hitam, rok, tailcoat, shoulder
+  cloak, dan ornamen kaki tidak berubah.
+- lembar-dual-winged-samurai.png (1080x2000): render empat sudut depan,
+  45 derajat, samping, belakang. Renderer C++ v1 yang sudah dipakai di folder
+  ini, render_utuh.cpp turunan render_static.cpp dengan kamera dijauhkan
+  (jarak 16, target y 3,3) karena model utuh lebih tinggi dan lebar.
+  540x960 per sudut, supersampling 2x, render terukur 1,245 detik empat sudut.
+  Cacat renderer v1 tetap: cahaya per-vertex,
+  tekstur nearest, bayangan blob.
+
+LIMA BAGIAN DIBUANG ATAS PERINTAH ARIQ
+- Sayap Phainon's 2nd form wings 123828292032903: grup Handle3 utuh dihapus.
+- Pedang pinggang Phainon's sword (waist) 123556763337753: grup Handle4 utuh dihapus.
+- Aksesori wajah Phainon 101948453236454: grup Handle5 utuh dihapus,
+  wajah kembali faceless polos.
+- Pelindung bahu kanan Varka's R-Shoulder Pad 79867327775657:
+  grup Handle8 utuh dihapus.
+- Penutup wajah Gojo 105319649196198: MENYATU, tidak bisa dihapus sebagai
+  grup utuh. Item Gojo adalah JacketAccessory yang di model utuh jadi grup
+  Handle2 berisi sekaligus komponen kepala berambut spiky dan masker hitam
+  plus kimono berlengan lebar, torso, dan roknya. Menghapus grup Handle2
+  utuh terbukti menghilangkan torso dan lengan atas seluruhnya karena bagian
+  badan Player di model ini tidak punya torso. Yang dihapus adalah komponen
+  terhubung terbesar Handle2 saja (1.610 dari 3.582 segitiga, wilayah kepala
+  y 5,15 sampai 7,12), yaitu rambut spiky dan masker Gojo. Kimono, lengan
+  lebar, dan rok Handle2 dipertahankan. Kerah hitam di leher tetap ada karena
+  itu bagian kimono, bukan masker.
+
+CARA MEMBANGUN ULANG
+- DROP_COMPONENTS=Handle2:0 SKIN_GROUPS=Player1,Player2,Player9,Player10,Player11,Player12 SKIN_HEX=B86639 \
+    python3 model-utuh/build_glb.py \
+    dual-winged-samurai.glb "Handle3,Handle4,Handle5,Handle8"
+- python3 convert_static.py dual-winged-samurai.glb data.bin
+- ./render_utuh data.bin frames
+
+CACAT VISUAL (dilihat sendiri dari lembar render)
+- Wajah faceless polos tanpa mata dan mulut, sesuai Faceless sesudah aksesori
+  wajah dibuang. Rambut putih Phainon menutupi sebagian wajah dari depan.
+- Lengan kimono sangat lebar dan kaku. Wajah, lengan bawah, dan tangan cokelat
+  hangat satu warna dengan pita kulit di kaki, tidak buntung. Permukaan atas
+  balok tangan terbaca lebih terang karena arah cahaya renderer. Kaki tertutup
+  rok tailcoat sampai bawah,
+  sepatu cuma garis bawah.
+- Shoulder cloak biru emas hanya terlihat jelas dari belakang dan samping,
+  dari depan cuma ujungnya di bahu kiri.
+- Warna keseluruhan abu putih pucat karena faktor Kd abu 0,639 dari mtl
+  dikalikan tekstur, sesuai render outfit aslinya.
