@@ -1,0 +1,20 @@
+{
+  "male_kain_doctor": {
+    "rust_ms": [
+      872.8874839998753,
+      852.1968390000438,
+      858.7550659999579,
+      844.936387999951,
+      861.6655519999767
+    ],
+    "rust_median_ms": 858.7550659999579,
+    "blender_ms": [
+      8107.87413900016,
+      6801.643193000018,
+      7996.301500999834
+    ],
+    "blender_median_ms": 7996.301500999834,
+    "rasio_blender_per_rust": 9.311504313152112
+  },
+  "catatan": "Pekerjaan sama baju Adam doctor, lapisan pisah bagian, fisika kain collision pin bake, plaket enam kancing ban pinggang manset, ukur jarak semua vertex, ekspor GLB, lembar pratinjau. Rust 6 panel termasuk pose lengan diangkat dan jalan plus ukur wilayah sendiri sadar grup dan kain antar bagian, Blender 4 sudut diam."
+}

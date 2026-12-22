@@ -1,0 +1,22 @@
+{
+  "mesin": "blender-python",
+  "masukan": "/home/hatch/workspace/roblox-avatar-yt/Masters/Male/Male.glb",
+  "keluaran_glb": "/home/hatch/workspace/mesin-rust-karakter/hasil-tahap0/blender/Male-tulis-ulang.glb",
+  "byte_keluaran": 356088,
+  "lembar_4_sudut": "/home/hatch/workspace/mesin-rust-karakter/hasil-tahap0/blender/Male-lembar-4-sudut.png",
+  "byte_lembar": 628170,
+  "hitungan": {
+    "objek_mesh": 15,
+    "vertex": 5539,
+    "segitiga": 5756,
+    "tulang": 22,
+    "objek_total": 17,
+    "material": 1,
+    "gambar_tekstur": 0
+  },
+  "waktu_ms": {
+    "impor": 317.551851272583,
+    "sampai_ekspor": 461.7195129394531,
+    "total_dalam_blender": 2818.6488151550293
+  }
+}

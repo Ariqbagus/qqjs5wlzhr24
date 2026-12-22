@@ -1,0 +1,388 @@
+{
+  "bagian": [
+    {
+      "bagian": "Kemeja badan kain",
+      "bobot_silang_sebelum": 72,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 79,
+        "sampel": 394
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.04879570007324219,
+        "minimum": 0.03499995917081833,
+        "negatif": 0,
+        "rata_rata": 0.053500883281230927,
+        "sampel": 394,
+        "simpangan": 0.016209887340664864
+      },
+      "segitiga": 784,
+      "segitiga_badan_sumber": 784,
+      "tepi_batas_sambungan": 0,
+      "vertex": 394
+    },
+    {
+      "bagian": "Kemeja lengan L kain",
+      "bobot_silang_sebelum": 0,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 61,
+        "sampel": 462
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.05070115625858307,
+        "minimum": 0.03499995544552803,
+        "negatif": 0,
+        "rata_rata": 0.05364268273115158,
+        "sampel": 462,
+        "simpangan": 0.013053366914391518
+      },
+      "segitiga": 944,
+      "segitiga_badan_sumber": 944,
+      "tepi_batas_sambungan": 0,
+      "vertex": 462
+    },
+    {
+      "bagian": "Kemeja lengan R kain",
+      "bobot_silang_sebelum": 0,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 66,
+        "sampel": 462
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.05053853616118431,
+        "minimum": 0.034999996423721313,
+        "negatif": 0,
+        "rata_rata": 0.05302214249968529,
+        "sampel": 462,
+        "simpangan": 0.012640561908483505
+      },
+      "segitiga": 944,
+      "segitiga_badan_sumber": 944,
+      "tepi_batas_sambungan": 0,
+      "vertex": 462
+    },
+    {
+      "bagian": "Celana kaki L kain",
+      "bobot_silang_sebelum": 28,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 113,
+        "sampel": 606
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.051355887204408646,
+        "minimum": 0.03499990329146385,
+        "negatif": 0,
+        "rata_rata": 0.05399973317980766,
+        "sampel": 606,
+        "simpangan": 0.015018901787698269
+      },
+      "segitiga": 1182,
+      "segitiga_badan_sumber": 1182,
+      "tepi_batas_sambungan": 28,
+      "vertex": 606
+    },
+    {
+      "bagian": "Celana kaki R kain",
+      "bobot_silang_sebelum": 62,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 127,
+        "sampel": 606
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.05103492736816406,
+        "minimum": 0.0349954292178154,
+        "negatif": 0,
+        "rata_rata": 0.05322536453604698,
+        "sampel": 606,
+        "simpangan": 0.014680479653179646
+      },
+      "segitiga": 1182,
+      "segitiga_badan_sumber": 1182,
+      "tepi_batas_sambungan": 28,
+      "vertex": 606
+    },
+    {
+      "bagian": "Sepatu L kain",
+      "bobot_silang_sebelum": 0,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 9,
+        "sampel": 58
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.054999999701976776,
+        "minimum": 0.05499968305230141,
+        "negatif": 0,
+        "rata_rata": 0.054999999701976776,
+        "sampel": 58,
+        "simpangan": 4.4086370110107964e-8
+      },
+      "segitiga": 112,
+      "segitiga_badan_sumber": 112,
+      "tepi_batas_sambungan": 0,
+      "vertex": 58
+    },
+    {
+      "bagian": "Sepatu R kain",
+      "bobot_silang_sebelum": 4,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 9,
+        "sampel": 58
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.05499999597668648,
+        "minimum": 0.05499968305230141,
+        "negatif": 0,
+        "rata_rata": 0.054999999701976776,
+        "sampel": 58,
+        "simpangan": 4.336404302307528e-8
+      },
+      "segitiga": 112,
+      "segitiga_badan_sumber": 112,
+      "tepi_batas_sambungan": 0,
+      "vertex": 58
+    }
+  ],
+  "bolong_segitiga_badan_tanpa_lapisan_di_wilayah_baju": 0,
+  "byte_keluaran": 546840,
+  "fisika_kain": true,
+  "keluaran_glb": "/home/hatch/workspace/mesin-rust-karakter/hasil-tahap2/rust/Male-kain.glb",
+  "lembar": "/home/hatch/workspace/mesin-rust-karakter/hasil-tahap2/rust/Male-kain-lembar.png",
+  "masukan": "/home/hatch/workspace/roblox-avatar-yt/Masters/Male/Male.glb",
+  "mesin": "rust",
+  "nyatu_bobot_silang_sebelum": 166,
+  "nyatu_bobot_silang_sesudah": 0,
+  "nyatu_panel_jembatan": 0,
+  "nyatu_vertex_bersama_antar_bagian": 0,
+  "panel_lembar": [
+    "depan diam",
+    "45 diam",
+    "samping diam",
+    "belakang diam",
+    "depan lengan diangkat 60 derajat",
+    "jalan pose sintetis 25 derajat"
+  ],
+  "resep_doctor": true,
+  "segitiga_badan_berlapisan": 5260,
+  "segitiga_badan_total": 5676,
+  "segitiga_lapisan": 5260,
+  "solver": {
+    "bagian": [
+      {
+        "bagian": "Kemeja badan kain",
+        "constraint_regang": 1176,
+        "constraint_tekuk": 1176,
+        "geser_dari_lapisan_kaku": {
+          "maksimum": 0.05835315212607384,
+          "median": 0.035303253680467606
+        },
+        "jarak_seluruh_badan_sebelum": {
+          "median": 0.07999997586011887,
+          "minimum": -0.08000004291534424,
+          "negatif": 69
+        },
+        "jarak_seluruh_badan_sesudah": {
+          "median": 0.04523950815200806,
+          "minimum": -0.06790000200271606,
+          "negatif": 79
+        },
+        "jarak_wilayah_sendiri_sebelum": {
+          "median": 0.07999998331069946,
+          "minimum": 0.07999932765960693,
+          "negatif": 0,
+          "simpangan": 1.4879304899295676e-7
+        },
+        "jarak_wilayah_sendiri_sesudah": {
+          "median": 0.04879570007324219,
+          "minimum": 0.03499995917081833,
+          "negatif": 0,
+          "simpangan": 0.016209887340664864
+        },
+        "kerut_laplacian_sebelum": 0.056598108261823654,
+        "kerut_laplacian_sesudah": 0.056538261473178864,
+        "partikel": 394,
+        "pin": 94
+      },
+      {
+        "bagian": "Kemeja lengan L kain",
+        "constraint_regang": 1404,
+        "constraint_tekuk": 1392,
+        "geser_dari_lapisan_kaku": {
+          "maksimum": 0.1468369960784912,
+          "median": 0.032109443098306656
+        },
+        "jarak_seluruh_badan_sebelum": {
+          "median": 0.07999996840953827,
+          "minimum": -0.07949447631835938,
+          "negatif": 86
+        },
+        "jarak_seluruh_badan_sesudah": {
+          "median": 0.04758146405220032,
+          "minimum": -0.08468401432037354,
+          "negatif": 61
+        },
+        "jarak_wilayah_sendiri_sebelum": {
+          "median": 0.07999998331069946,
+          "minimum": -0.07949098944664001,
+          "negatif": 33,
+          "simpangan": 0.02951241098344326
+        },
+        "jarak_wilayah_sendiri_sesudah": {
+          "median": 0.05070115625858307,
+          "minimum": 0.03499995544552803,
+          "negatif": 0,
+          "simpangan": 0.013053366914391518
+        },
+        "kerut_laplacian_sebelum": 0.08892636001110077,
+        "kerut_laplacian_sesudah": 0.08691716939210892,
+        "partikel": 462,
+        "pin": 53
+      },
+      {
+        "bagian": "Kemeja lengan R kain",
+        "constraint_regang": 1404,
+        "constraint_tekuk": 1392,
+        "geser_dari_lapisan_kaku": {
+          "maksimum": 0.11689642816781998,
+          "median": 0.031117914244532585
+        },
+        "jarak_seluruh_badan_sebelum": {
+          "median": 0.07999994605779648,
+          "minimum": -0.07949447631835938,
+          "negatif": 88
+        },
+        "jarak_seluruh_badan_sesudah": {
+          "median": 0.049361005425453186,
+          "minimum": -0.07315301895141602,
+          "negatif": 66
+        },
+        "jarak_wilayah_sendiri_sebelum": {
+          "median": 0.07999997586011887,
+          "minimum": -0.07949000597000122,
+          "negatif": 35,
+          "simpangan": 0.02802411839365959
+        },
+        "jarak_wilayah_sendiri_sesudah": {
+          "median": 0.05053853616118431,
+          "minimum": 0.034999996423721313,
+          "negatif": 0,
+          "simpangan": 0.012640561908483505
+        },
+        "kerut_laplacian_sebelum": 0.08872436732053757,
+        "kerut_laplacian_sesudah": 0.0865364596247673,
+        "partikel": 462,
+        "pin": 53
+      },
+      {
+        "bagian": "Celana kaki L kain",
+        "constraint_regang": 1785,
+        "constraint_tekuk": 1755,
+        "geser_dari_lapisan_kaku": {
+          "maksimum": 0.14512385427951813,
+          "median": 0.03323238343000412
+        },
+        "jarak_seluruh_badan_sebelum": {
+          "median": 0.07418739795684814,
+          "minimum": -0.07999999821186066,
+          "negatif": 166
+        },
+        "jarak_seluruh_badan_sesudah": {
+          "median": 0.046173956245183945,
+          "minimum": -0.07999992370605469,
+          "negatif": 113
+        },
+        "jarak_wilayah_sendiri_sebelum": {
+          "median": 0.07999998331069946,
+          "minimum": -0.07922700047492981,
+          "negatif": 63,
+          "simpangan": 0.035952575504779816
+        },
+        "jarak_wilayah_sendiri_sesudah": {
+          "median": 0.051355887204408646,
+          "minimum": 0.03499990329146385,
+          "negatif": 0,
+          "simpangan": 0.015018901787698269
+        },
+        "kerut_laplacian_sebelum": 0.08623503148555756,
+        "kerut_laplacian_sesudah": 0.08496756851673126,
+        "partikel": 606,
+        "pin": 101
+      },
+      {
+        "bagian": "Celana kaki R kain",
+        "constraint_regang": 1785,
+        "constraint_tekuk": 1755,
+        "geser_dari_lapisan_kaku": {
+          "maksimum": 0.15246820449829102,
+          "median": 0.03333316370844841
+        },
+        "jarak_seluruh_badan_sebelum": {
+          "median": 0.07702765613794327,
+          "minimum": -0.07999996840953827,
+          "negatif": 159
+        },
+        "jarak_seluruh_badan_sesudah": {
+          "median": 0.04719604551792145,
+          "minimum": -0.07999992370605469,
+          "negatif": 127
+        },
+        "jarak_wilayah_sendiri_sebelum": {
+          "median": 0.07999998331069946,
+          "minimum": -0.07677790522575378,
+          "negatif": 53,
+          "simpangan": 0.03330903872847557
+        },
+        "jarak_wilayah_sendiri_sesudah": {
+          "median": 0.05103492736816406,
+          "minimum": 0.0349954292178154,
+          "negatif": 0,
+          "simpangan": 0.014680479653179646
+        },
+        "kerut_laplacian_sebelum": 0.08528992533683777,
+        "kerut_laplacian_sesudah": 0.08442917466163635,
+        "partikel": 606,
+        "pin": 101
+      }
+    ],
+    "collision": "BVH segitiga wilayah badan sendiri per bagian, sadar grup tumpang sendi, kain lawan kain tetangga torso lengan dan kaki kanan kiri, sepatu kaku tidak disimulasikan",
+    "compliance_regang": 1.0000000116860974e-7,
+    "compliance_tekuk": 1.9999999949504854e-6,
+    "dt": 0.01666666753590107,
+    "gravitasi": -1.600000023841858,
+    "jarak_collision_badan_minimum": 0.03500000014901161,
+    "jarak_collision_kain_antar_bagian_minimum": 0.012000000104308128,
+    "jarak_minimum_kain_antar_bagian": {
+      "kaki_L_kaki_R": 0.0,
+      "kaki_R_kaki_L": 0.0,
+      "lengan_L_torso": 0.0029220168944448233,
+      "lengan_R_torso": 0.0024832270573824644
+    },
+    "negatif_seluruh_badan_total": {
+      "sebelum": 568,
+      "sesudah": 446
+    },
+    "negatif_wilayah_sendiri_total": {
+      "sebelum": 184,
+      "sesudah": 0
+    },
+    "solver": "XPBD posisi, constraint jarak regang dan tekuk, pin pita atas bawah tepi sambungan strip plaket",
+    "substeps": 70,
+    "susut_rest": 0.9599999785423279,
+    "tarik_pas_badan_per_substep": 0.07999999821186066,
+    "waktu_solver_ms": 645.815539
+  },
+  "tahap": 2,
+  "waktu_ms": {
+    "klasifikasi": 2.063676,
+    "lapisan": 5.905028,
+    "pratinjau": 852.7244499999999,
+    "solver_selesai": 652.066495,
+    "total": 857.0340950000001,
+    "ukur": 709.3818779999999
+  }
+}

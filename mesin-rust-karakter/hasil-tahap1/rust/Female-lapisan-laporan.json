@@ -1,0 +1,167 @@
+{
+  "bagian": [
+    {
+      "bagian": "Kemeja badan lapisan",
+      "bobot_silang_sebelum": 1361,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 0,
+        "sampel": 163
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.03999908268451691,
+        "minimum": 0.020598771050572395,
+        "negatif": 0,
+        "sampel": 704
+      },
+      "segitiga": 8201,
+      "segitiga_badan_sumber": 8201,
+      "tepi_batas_sambungan": 239,
+      "vertex": 4219
+    },
+    {
+      "bagian": "Kemeja lengan L lapisan",
+      "bobot_silang_sebelum": 365,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 1,
+        "sampel": 165
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.0399998277425766,
+        "minimum": -0.03998662903904915,
+        "negatif": 1,
+        "sampel": 933
+      },
+      "segitiga": 5493,
+      "segitiga_badan_sumber": 5493,
+      "tepi_batas_sambungan": 103,
+      "vertex": 2798
+    },
+    {
+      "bagian": "Kemeja lengan R lapisan",
+      "bobot_silang_sebelum": 224,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 0,
+        "sampel": 175
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.03999895602464676,
+        "minimum": 0.036752112209796906,
+        "negatif": 0,
+        "sampel": 786
+      },
+      "segitiga": 3066,
+      "segitiga_badan_sumber": 3066,
+      "tepi_batas_sambungan": 78,
+      "vertex": 1572
+    },
+    {
+      "bagian": "Celana kaki L lapisan",
+      "bobot_silang_sebelum": 344,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 21,
+        "sampel": 163
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.03999996930360794,
+        "minimum": -0.008131072856485844,
+        "negatif": 1,
+        "sampel": 747
+      },
+      "segitiga": 14698,
+      "segitiga_badan_sumber": 14698,
+      "tepi_batas_sambungan": 238,
+      "vertex": 7468
+    },
+    {
+      "bagian": "Celana kaki R lapisan",
+      "bobot_silang_sebelum": 284,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 19,
+        "sampel": 163
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.03999996930360794,
+        "minimum": -0.03999999538064003,
+        "negatif": 1,
+        "sampel": 718
+      },
+      "segitiga": 9859,
+      "segitiga_badan_sumber": 9859,
+      "tepi_batas_sambungan": 189,
+      "vertex": 5024
+    },
+    {
+      "bagian": "Sepatu L lapisan",
+      "bobot_silang_sebelum": 0,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 20,
+        "sampel": 168
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.044999994337558746,
+        "minimum": 0.04461519047617912,
+        "negatif": 0,
+        "sampel": 1007
+      },
+      "segitiga": 3896,
+      "segitiga_badan_sumber": 3896,
+      "tepi_batas_sambungan": 130,
+      "vertex": 2014
+    },
+    {
+      "bagian": "Sepatu R lapisan",
+      "bobot_silang_sebelum": 0,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 18,
+        "sampel": 170
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.044999994337558746,
+        "minimum": -0.0449996292591095,
+        "negatif": 3,
+        "sampel": 1354
+      },
+      "segitiga": 2606,
+      "segitiga_badan_sumber": 2606,
+      "tepi_batas_sambungan": 100,
+      "vertex": 1354
+    }
+  ],
+  "bolong_segitiga_badan_tanpa_lapisan_di_wilayah_baju": 0,
+  "byte_keluaran": 3035096,
+  "keluaran_glb": "/home/hatch/workspace/mesin-rust-karakter/hasil-tahap1/rust/Female-lapisan.glb",
+  "lembar": "/home/hatch/workspace/mesin-rust-karakter/hasil-tahap1/rust/Female-lapisan-lembar.png",
+  "masukan": "/home/hatch/workspace/roblox-avatar-yt/Masters/Female/Female.glb",
+  "mesin": "rust",
+  "nyatu_bobot_silang_sebelum": 2578,
+  "nyatu_bobot_silang_sesudah": 0,
+  "nyatu_panel_jembatan": 0,
+  "nyatu_vertex_bersama_antar_bagian": 0,
+  "panel_lembar": [
+    "depan diam",
+    "45 diam",
+    "samping diam",
+    "belakang diam",
+    "depan lengan diangkat 60 derajat",
+    "jalan pose sintetis 25 derajat"
+  ],
+  "resep_doctor": false,
+  "segitiga_badan_berlapisan": 47819,
+  "segitiga_badan_total": 48934,
+  "segitiga_lapisan": 47819,
+  "tahap": 1,
+  "waktu_ms": {
+    "klasifikasi": 19.747792,
+    "lapisan": 56.985338000000006,
+    "pratinjau": 2981.17547,
+    "total": 3005.391324,
+    "ukur": 2678.727921
+  }
+}

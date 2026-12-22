@@ -1,0 +1,30 @@
+{
+  "male": {
+    "rust_ms": [
+      329.21808500032057,
+      321.77157499972964,
+      358.24161000027743,
+      322.9622809999455,
+      325.9595170002285
+    ],
+    "rust_median_ms": 325.9595170002285,
+    "blender_ms": [
+      3377.3634389999643,
+      3578.2678139999007,
+      3592.7208440002687
+    ],
+    "blender_median_ms": 3578.2678139999007,
+    "rasio_blender_per_rust": 10.977644852742227
+  },
+  "female_rust": {
+    "ms": [
+      2864.04869099988,
+      2818.6210100002427,
+      3025.538544000028,
+      2946.1654659999112,
+      3011.907577999864
+    ],
+    "median_ms": 2946.1654659999112
+  },
+  "catatan": "Pekerjaan sama lapisan pisah bagian Male, las, offset, bobot bersih, plaket kancing, ukur tepi, ekspor GLB, lembar pratinjau. Rust 6 panel termasuk pose dan ukur jarak bertanda, Blender 4 sudut diam."
+}

@@ -1,0 +1,34 @@
+{
+  "bin_persis_sama": true,
+  "byte_keluaran": 341796,
+  "byte_lembar": 3146548,
+  "byte_masukan": 341832,
+  "hash_bin": "aa6a68763cdaaac9",
+  "hitungan": {
+    "animasi": 0,
+    "gambar_tekstur": 0,
+    "material": 1,
+    "mesh": 14,
+    "node": 38,
+    "primitive": 14,
+    "primitive_joints": 14,
+    "primitive_normal": 14,
+    "primitive_uv": 14,
+    "primitive_weights": 14,
+    "segitiga": 5676,
+    "skin": 1,
+    "tulang": 22,
+    "vertex": 5497
+  },
+  "json_semantik_sama": true,
+  "keluaran_glb": "../hasil-tahap0/rust/Male-tulis-ulang.glb",
+  "lembar_4_sudut": "../hasil-tahap0/rust/Male-lembar-4-sudut.png",
+  "masukan": "/home/hatch/workspace/roblox-avatar-yt/Masters/Male/Male.glb",
+  "mesin": "rust",
+  "tulis_ulang_tanpa_kehilangan_data": true,
+  "waktu_ms": {
+    "baca": 5.854902,
+    "sampai_tulis_verifikasi": 10.926699999999999,
+    "total": 78.399439
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "mesin": "blender-python",
+  "masukan": "/home/hatch/workspace/roblox-avatar-yt/Masters/Female/Female.glb",
+  "keluaran_glb": "/home/hatch/workspace/mesin-rust-karakter/hasil-tahap0/blender/Female-tulis-ulang.glb",
+  "byte_keluaran": 1458128,
+  "lembar_4_sudut": "/home/hatch/workspace/mesin-rust-karakter/hasil-tahap0/blender/Female-lembar-4-sudut.png",
+  "byte_lembar": 640426,
+  "hitungan": {
+    "objek_mesh": 2,
+    "vertex": 24511,
+    "segitiga": 49014,
+    "tulang": 22,
+    "objek_total": 3,
+    "material": 1,
+    "gambar_tekstur": 0
+  },
+  "waktu_ms": {
+    "impor": 356.68420791625977,
+    "sampai_ekspor": 644.6988582611084,
+    "total_dalam_blender": 3279.9527645111084
+  }
+}

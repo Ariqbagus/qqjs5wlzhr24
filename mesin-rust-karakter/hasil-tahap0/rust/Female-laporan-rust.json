@@ -1,0 +1,34 @@
+{
+  "bin_persis_sama": true,
+  "byte_keluaran": 1378408,
+  "byte_lembar": 3146548,
+  "byte_masukan": 1378444,
+  "hash_bin": "e025f5832226febb",
+  "hitungan": {
+    "animasi": 0,
+    "gambar_tekstur": 0,
+    "material": 1,
+    "mesh": 1,
+    "node": 24,
+    "primitive": 1,
+    "primitive_joints": 1,
+    "primitive_normal": 1,
+    "primitive_uv": 0,
+    "primitive_weights": 1,
+    "segitiga": 48934,
+    "skin": 1,
+    "tulang": 22,
+    "vertex": 24469
+  },
+  "json_semantik_sama": true,
+  "keluaran_glb": "/home/hatch/workspace/mesin-rust-karakter/hasil-tahap0/rust/Female-tulis-ulang.glb",
+  "lembar_4_sudut": "/home/hatch/workspace/mesin-rust-karakter/hasil-tahap0/rust/Female-lembar-4-sudut.png",
+  "masukan": "/home/hatch/workspace/roblox-avatar-yt/Masters/Female/Female.glb",
+  "mesin": "rust",
+  "tulis_ulang_tanpa_kehilangan_data": true,
+  "waktu_ms": {
+    "baca": 0.98685,
+    "sampai_tulis_verifikasi": 10.271758,
+    "total": 131.099458
+  }
+}

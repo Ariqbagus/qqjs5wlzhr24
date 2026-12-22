@@ -1,0 +1,167 @@
+{
+  "bagian": [
+    {
+      "bagian": "Kemeja badan lapisan",
+      "bobot_silang_sebelum": 72,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 54,
+        "sampel": 197
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.07999998331069946,
+        "minimum": 0.07999932765960693,
+        "negatif": 0,
+        "sampel": 394
+      },
+      "segitiga": 784,
+      "segitiga_badan_sumber": 784,
+      "tepi_batas_sambungan": 0,
+      "vertex": 394
+    },
+    {
+      "bagian": "Kemeja lengan L lapisan",
+      "bobot_silang_sebelum": 0,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 38,
+        "sampel": 231
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.07999998331069946,
+        "minimum": -0.07949098944664001,
+        "negatif": 33,
+        "sampel": 462
+      },
+      "segitiga": 944,
+      "segitiga_badan_sumber": 944,
+      "tepi_batas_sambungan": 0,
+      "vertex": 462
+    },
+    {
+      "bagian": "Kemeja lengan R lapisan",
+      "bobot_silang_sebelum": 0,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 45,
+        "sampel": 231
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.07999997586011887,
+        "minimum": -0.07949000597000122,
+        "negatif": 35,
+        "sampel": 462
+      },
+      "segitiga": 944,
+      "segitiga_badan_sumber": 944,
+      "tepi_batas_sambungan": 0,
+      "vertex": 462
+    },
+    {
+      "bagian": "Celana kaki L lapisan",
+      "bobot_silang_sebelum": 28,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 49,
+        "sampel": 202
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.07999998331069946,
+        "minimum": -0.07922700047492981,
+        "negatif": 63,
+        "sampel": 606
+      },
+      "segitiga": 1182,
+      "segitiga_badan_sumber": 1182,
+      "tepi_batas_sambungan": 28,
+      "vertex": 606
+    },
+    {
+      "bagian": "Celana kaki R lapisan",
+      "bobot_silang_sebelum": 62,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 61,
+        "sampel": 202
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.07999998331069946,
+        "minimum": -0.07677790522575378,
+        "negatif": 53,
+        "sampel": 606
+      },
+      "segitiga": 1182,
+      "segitiga_badan_sumber": 1182,
+      "tepi_batas_sambungan": 28,
+      "vertex": 606
+    },
+    {
+      "bagian": "Sepatu L lapisan",
+      "bobot_silang_sebelum": 0,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 9,
+        "sampel": 58
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.054999999701976776,
+        "minimum": 0.05499968305230141,
+        "negatif": 0,
+        "sampel": 58
+      },
+      "segitiga": 112,
+      "segitiga_badan_sumber": 112,
+      "tepi_batas_sambungan": 0,
+      "vertex": 58
+    },
+    {
+      "bagian": "Sepatu R lapisan",
+      "bobot_silang_sebelum": 4,
+      "bobot_silang_sesudah": 0,
+      "jarak_seluruh_badan": {
+        "negatif": 9,
+        "sampel": 58
+      },
+      "jarak_wilayah_sendiri": {
+        "median": 0.05499999597668648,
+        "minimum": 0.05499968305230141,
+        "negatif": 0,
+        "sampel": 58
+      },
+      "segitiga": 112,
+      "segitiga_badan_sumber": 112,
+      "tepi_batas_sambungan": 0,
+      "vertex": 58
+    }
+  ],
+  "bolong_segitiga_badan_tanpa_lapisan_di_wilayah_baju": 0,
+  "byte_keluaran": 540600,
+  "keluaran_glb": "/home/hatch/workspace/mesin-rust-karakter/hasil-tahap1/rust/Male-lapisan.glb",
+  "lembar": "/home/hatch/workspace/mesin-rust-karakter/hasil-tahap1/rust/Male-lapisan-lembar.png",
+  "masukan": "/home/hatch/workspace/roblox-avatar-yt/Masters/Male/Male.glb",
+  "mesin": "rust",
+  "nyatu_bobot_silang_sebelum": 166,
+  "nyatu_bobot_silang_sesudah": 0,
+  "nyatu_panel_jembatan": 0,
+  "nyatu_vertex_bersama_antar_bagian": 0,
+  "panel_lembar": [
+    "depan diam",
+    "45 diam",
+    "samping diam",
+    "belakang diam",
+    "depan lengan diangkat 60 derajat",
+    "jalan pose sintetis 25 derajat"
+  ],
+  "resep_doctor": true,
+  "segitiga_badan_berlapisan": 5260,
+  "segitiga_badan_total": 5676,
+  "segitiga_lapisan": 5260,
+  "tahap": 1,
+  "waktu_ms": {
+    "klasifikasi": 2.252218,
+    "lapisan": 6.201041,
+    "pratinjau": 316.857864,
+    "total": 321.399877,
+    "ukur": 195.75779500000002
+  }
+}
