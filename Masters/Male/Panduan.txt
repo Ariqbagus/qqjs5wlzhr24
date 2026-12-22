@@ -1,0 +1,73 @@
+MALE MASTER R4, SEJAJAR FEMALE
+Badan: R15 - Skinned polos pilihan Ariq, bundle 256716248935341,
+outfit 5464570052220579, OBJ tarikan di r3-kerja/tarikan/.
+14 grup badan Player2 sampai Player15 tanpa kepala bawaan, 5.493 vertex,
+5.676 segitiga, geometri asli tidak dibentuk ulang, tidak digabung,
+tidak diskala. Badan balok lurus lebar itu keputusan Ariq.
+
+ENAM BERKAS
+Male.blend    master netral tanpa kepala, siap dipose.
+Walk.blend    contoh berkepala rambut putih Dual Winged Samurai,
+              tekan Space untuk jalan.
+Male.glb      portabel, mesh dan skin saja, tanpa animasi.
+Preview.mp4   jalan lalu melambai.
+Panduan.txt   berkas ini.
+profile.json  master_body Male.
+
+RIG 34 TULANG
+ROOT, Travel, Pelvis, Spine, Chest, Neck, Head, Hair, Hair.L, Hair.R,
+Clavicle.L, UpperArm.L, Forearm.L, Hand.L, Socket.L,
+Clavicle.R, UpperArm.R, Forearm.R, Hand.R, Socket.R,
+Thigh.L, Shin.L, Boot.L, Thigh.R, Shin.R, Boot.R,
+Knee.L, Hand_IK.L, Elbow.L, Knee.R, Hand_IK.R, Elbow.R,
+Foot_IK.L, Foot_IK.R.
+Kaki IK chain 2 ke Foot_IK, pole Knee di depan, Sole guard membatasi
+telapak tidak di bawah lantai dan tidak menyeberang garis tengah,
+foot locking menahan kaki tumpu di dunia saat Travel maju.
+Lengan FK UpperArm Forearm Hand, bisa IK lewat Hand_IK dan Elbow:
+posisikan Hand_IK di pergelangan dulu, baru naikkan properti IK
+pada Hand_IK dari 0 ke 1. Socket.L dan Socket.R untuk properti tangan.
+Sendi lutut offset y -0,08 dan siku y +0,06 seperti Female, karena
+rantai lurus persis singular untuk solver IK. Geometri tidak berubah.
+Skinning halus per vertex di pita sendi, rest pose tetap bentuk asli.
+
+AKSI
+01 | Walk dan 02 | Wave, 96 frame 24 fps, kunci frame 97 menutup siklus.
+Walk maju 1,8 satuan per detik, Travel menggerakkan badan, target kaki
+tumpu diam di dunia. Kamera Portrait, Front, Side mengikuti Travel.
+
+PLUG KEPALA
+HEAD_SOCKET Empty mengikuti tulang Head, dunia (0, 0, 4,01) saat istirahat.
+Kepala dan rambut satu Empty induk HEAD • Adam samurai, dipasang ke
+HEAD_SOCKET dengan Keep Transform, skala 1,08.
+Kepala Player1 z 3,930 sampai 5,063, atas torso z 4,01, dagu menimpa
+leher 0,08, tidak tenggelam, tidak melayang. Rambut Handle1 z 3,698
+sampai 5,729. Kepala pengganti katalog jangan dipakai.
+
+WARDROBE
+Text Editor > WardrobeMaleR4.py > Run Script, lalu N > Outfit.
+Plug terkalibrasi yang ada: kepala contoh, pasang dan lepas dari panel.
+Profil di Items/Male.json dan teks Item.Male.json di dalam blend.
+Belum ada baju donor terkalibrasi untuk Male. Panel tidak membuat
+shell baju. Baju donor masuk satu per satu: primitive dipisah dari
+avatar utuh yang sudah memakainya, UV dan tekstur asli dipertahankan,
+weld, sejajar titik kunci ke rest pose, Fit ringan + transfer bobot,
+tembus diukur segitiga demi segitiga, panel tidak dipotong.
+Outfit adalah lapisan opsional, bukan perubahan permanen badan.
+
+UKURAN UJI 22 DES 2026
+Walk lutut menekuk maksimum 1,104 rad, 63,3 derajat.
+Drift kaki tumpu maksimum 0,000003 satuan per frame, median 0,000001.
+Telapak terendah Walk z 0,010, Wave z 0,010, tidak masuk lantai.
+BVH badan tiap frame 1 sampai 96: Walk total 152.398 pasangan,
+non-tetangga 39.694; Wave total 122.814, non-tetangga 24.523.
+Pose istirahat saja 1.640 pasangan per frame, karena 14 grup R15 asli
+memang saling tumpang volume di sendi dan bidang sentuh kiri kanan.
+Angka itu apa adanya, bukan nol, dan bukan tembus kulit yang terlihat
+dari luar. Kepala ke torso: jarak bertanda minimum -0,08 di dagu,
+median 0,204. Rambut ke torso minimum -0,173, median 0,671.
+
+CATATAN
+R1, R2, R3 tersimpan terpisah, jangan ditimpa. Jangan commit tanpa
+perintah Ariq. Female master dan Dual Winged Samurai ter-commit
+jangan diubah.

@@ -1,0 +1,9 @@
+Animasi C++ Male R4 berjalan, 22 Des 2026. Perintah Ariq buat animasi c++ dia berjalan.
+Basis Walk.blend Male R4 berkepala rambut putih Dual Winged Samurai, badan R15 - Skinned polos tanpa shell baju, bentuk tidak diubah.
+Jalur pipeline terbukti: export_male.py ekspor GLB beranimasi Walk 96 frame, convert_male.py GLB ke biner CPPR1 (adaptasi convert.py lama, filter aksi 01 | Walk, prim kepala tanpa JOINTS diberi nol), male_jalan.cpp salinan senja_video.cpp renderer C++ v1 (cahaya per-vertex, tekstur nearest, supersampling 2x) diadaptasi satu karakter, 640x360 16:9, kamera tracking arc -0,30 ke +0,30 radian, jarak 14,0 ke 12,6, tinggi 5,2 ke 4,6, target y 3,0, fov 38. Kepala tidak ter-skinning dirender lewat transform node HEAD_SOCKET, bukan shell.
+Set jalan kota senja C++ plus Poly Haven CC0 sama dengan langkah 6: HDRI the_sky_is_on_fire 2k, asphalt_02, concrete_floor_01. Matahari satu arah, bayangan blob.
+Loop Walk 4 detik diulang 2,5 kali untuk 10 detik, kompensasi travel 1,8 satuan per detik di offset supaya sambungan loop tidak melompat dan kaki tumpu tidak meluncur. Drift kaki tumpu rig terukur sebelumnya maksimum 0,000003, lutut menekuk 63,3 derajat.
+Hasil ../male-r4-jalan-cpp-senja-10s-640x360-24fps.mp4, 640x360, 24 fps, 240 frame, 10,000 detik, 4.878.372 byte, ffprobe terverifikasi.
+Waktu: compile 8,340 detik, render 146,062 detik, encode 9,620 detik. Durasi video 10 detik, terpisah dari waktu render.
+Cacat: badan balok polos tanpa baju sesuai keadaan Male R4, wajah polos, kulit kepala lebih terang dari badan, rambut kaku ikut kepala, bayangan blob gelap terbaca seperti bercak persegi di aspal, lingkaran cahaya lampu di tanah terbaca seperti piring oranye, dunia stylized low-poly bukan fotorealistik, tanpa suara.
+Frame PPM mentah dihapus sesudah encode. Belum di-commit, belum di-push.
